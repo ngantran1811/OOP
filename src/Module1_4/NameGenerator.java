@@ -3,21 +3,27 @@ import java.util.Arrays;
 import java.util.Random;
 import java.util.Scanner;
 
-
 public class NameGenerator {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
         String[] firstNames = {"John", "Alex", "Lisa", "Jack", "Anna"};
-        String[] lastName = {"Katy", "Bot", "Rosie", "Max", "Ruby"};
+        String[] lastNames = {"Katy", "Bot", "Rosie", "Max", "Ruby"};
 
         System.out.print("How many names to generate? ");
-        int size = scanner.nextInt();
-        int[] numbers = new int[size];
+        int count = scanner.nextInt();
 
-        for (int i = 0; i < size; i++) {
+        Random random = new Random();
+        for (int i=0; i < count; i++ ) {
+            int indexFirst = random.nextInt(firstNames.length);
+            int indexLast = random.nextInt(lastNames.length);
 
+            String firstName = firstNames[indexFirst];
+            String lastName = lastNames[indexLast];
+
+            String fullName = firstName + " " + lastName;
+            System.out.println("The full name is " + fullName);
         }
-
+        scanner.close();
     }
 }
