@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="281b66a0-0913-4c9a-be4c-328580a146fc" name="Changes" comment="add task 3" />
+    <list default="true" id="281b66a0-0913-4c9a-be4c-328580a146fc" name="Changes" comment="add task 3">
+      <change afterPath="$PROJECT_DIR$/src/Module2_3/test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Module2_1/Television.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module2_1/Television.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Module2_1/TelevisionViewer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module2_1/TelevisionViewer.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,37 +46,37 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Binary.executor": "Run",
-    "Application.Cat.executor": "Run",
-    "Application.Convert.executor": "Run",
-    "Application.Equation.executor": "Run",
-    "Application.Measurement.executor": "Run",
-    "Application.Multiplication.executor": "Run",
-    "Application.NameGenerator.executor": "Run",
-    "Application.Prime.executor": "Run",
-    "Application.Removing.executor": "Run",
-    "Application.Subarray.executor": "Run",
-    "Application.SumOfThreeNumbers.executor": "Run",
-    "Application.Task1.executor": "Run",
-    "Application.Task2.executor": "Run",
-    "Application.TelevisionViewer.executor": "Run",
-    "Application.Triangles.executor": "Run",
-    "Application.test.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/tranl/OneDrive/MetroDocument/OOP",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Binary.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Cat.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Convert.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Equation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Measurement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Multiplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NameGenerator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Prime.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Removing.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Subarray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfThreeNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Task1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Task2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TelevisionViewer.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Triangles.executor&quot;: &quot;Run&quot;,
+    &quot;Application.test.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tranl/OneDrive/MetroDocument/OOP&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
