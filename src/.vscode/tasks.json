@@ -1,0 +1,29 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Diagnose module6_4 Maven build",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"module6_4/pom.xml",
+				"compile"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run module6_4 JavaFX app",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$env:JAVA_HOME='C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot'; $env:PATH=\"$env:JAVA_HOME\\bin;$env:PATH\"; & 'C:\\Users\\tranl\\AppData\\Local\\Temp\\maven\\apache-maven-3.9.11\\bin\\mvn.cmd' -f 'module6_4/pom.xml' compile org.openjfx:javafx-maven-plugin:0.0.8:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

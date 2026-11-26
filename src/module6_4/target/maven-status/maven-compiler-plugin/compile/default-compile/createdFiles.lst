@@ -1,0 +1,4 @@
+view\NoteApp.class
+model\Note.class
+model\Notebook.class
+controller\NoteController.class

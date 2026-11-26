@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" spacing="10.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.NoteController">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" text="MY NOTEBOOK" textAlignment="CENTER" textFill="#093da6" textOverrun="CENTER_ELLIPSIS">
+         <font>
+            <Font name="System Italic" size="22.0" />
+         </font>
+      </Label>
+      <TextField fx:id="titleField" promptText="Title" />
+      <TextArea fx:id="contentArea" prefHeight="200.0" prefWidth="200.0" promptText="How was your day?" />
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#handleAddNote" text="Add" textFill="#d72a2a" />
+            <Button mnemonicParsing="false" onAction="#handleUpdateNote" text="Update" textFill="#268f42" />
+            <Button mnemonicParsing="false" onAction="#handleDeleteNote" text="Delete" textFill="#db0fbd" />
+         </children>
+      </HBox>
+      <ListView fx:id="noteListView" onMouseClicked="#handleSelectNote" prefHeight="200.0" prefWidth="200.0" />
+   </children>
+   <padding>
+      <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+   </padding>
+</VBox>
