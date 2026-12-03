@@ -1,0 +1,30 @@
+.root {
+    -fx-font-family: "Arial", "Helvetica", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #00699d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.button:hover {
+    -fx-background-color: #033b5a;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.text-field:readonly {
+    -fx-background-color: #e8f0fe;
+    -fx-border-color: #c2e7ff;
+    -fx-text-fill: #1967d2;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}

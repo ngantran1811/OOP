@@ -1,0 +1,40 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Diagnose Module7_2 Maven build",
+			"type": "shell",
+			"command": "C:\\Users\\tranl\\AppData\\Local\\Temp\\maven\\apache-maven-3.9.11\\bin\\mvn.cmd",
+			"args": [
+				"-f",
+				"pom.xml",
+				"compile"
+			],
+			"isBackground": false,
+			"options": {
+				"env": {
+					"JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot"
+				}
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Module7_2 JavaFX app",
+			"type": "shell",
+			"command": "C:\\Users\\tranl\\AppData\\Local\\Temp\\maven\\apache-maven-3.9.11\\bin\\mvn.cmd",
+			"args": [
+				"-f",
+				"pom.xml",
+				"compile",
+				"org.openjfx:javafx-maven-plugin:0.0.8:run"
+			],
+			"isBackground": true,
+			"options": {
+				"env": {
+					"JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot"
+				}
+			},
+			"problemMatcher": []
+		}
+	]
+}
